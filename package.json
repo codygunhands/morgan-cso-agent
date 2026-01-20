@@ -1,0 +1,23 @@
+{
+  "name": "morgan-cso-agent",
+  "version": "1.0.0",
+  "description": "AI Agent for Security & Compliance - CSO role",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "fastify": "^4.24.3",
+    "@prisma/client": "^5.7.1",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "prisma": "^5.7.1"
+  }
+}
